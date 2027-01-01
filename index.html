@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="data:,">
 <title>聖和表 SHOWA TATAMI｜熊本県八代市のいぐさ加工農家・東家聖治</title>
-<meta name="description" content="熊本県八代市のいぐさ加工農家・東家聖治が作る畳表ブランド「聖和表」。畳替えで、みんなを癒して笑顔にしたい。一般の方へ、畳屋さんへ、問屋さんへ。">
+<meta name="description" content="熊本県八代市のいぐさ加工農家・東家聖治が作る畳表ブランド「聖和表」。畳替えで、みんなを癒して笑顔にしたい。一般の方へ、畳屋さんへ、問屋さんへ。畳替えの流れ、畳屋さんの探し方、よくある質問もご案内しています。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -255,6 +255,62 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
 .wholesale-card .member-form button{background:var(--gold);color:#2a2110}
 @media (prefers-color-scheme: dark){.member-panel.gold .member-panel-head .tag{color:#171b12}.wholesale-card .member-form button{background:var(--gold);color:#171b12}}
 .member-close{margin-top:26px;font:inherit;font-weight:700;color:var(--sub);background:none;border:1.5px solid var(--line);border-radius:999px;padding:9px 22px;min-height:44px;cursor:pointer}
+
+/* ---- nav / repeated contact / flow / faq / news (popular-site improvements) ---- */
+.topnav{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1.5px solid var(--line)}
+@media(max-width:819px){.topnav{position:static}}
+.topnav-in{max-width:1060px;margin:0 auto;padding:10px 20px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.topnav a{text-decoration:none;font-weight:700;font-size:.95rem;min-height:44px;display:inline-flex;align-items:center}
+.topnav a:hover{color:var(--igusa)}
+.topnav .nav-cta{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px}
+.topnav .nav-cta a{border:1.5px solid var(--igusa);color:var(--igusa-d);border-radius:999px;padding:6px 16px;font-weight:900}
+.topnav .nav-cta a.line{background:#06c755;border-color:#06c755;color:#fff}
+.subhead{font-size:clamp(1.25rem,3.6vw,1.6rem);margin:44px 0 6px;color:var(--igusa-d)}
+.sub-lead{color:var(--sub);margin:0 0 20px;max-width:44em}
+.cta-strip{margin-top:30px;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:24px 26px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.cta-strip p{margin:0;font-weight:700;max-width:30em}
+.cta-btns{display:flex;flex-wrap:wrap;gap:10px}
+.cta-btns a{display:inline-block;text-decoration:none;font-weight:900;border:1.5px solid var(--igusa);color:var(--igusa-d);border-radius:999px;padding:10px 20px;min-height:44px}
+.cta-btns a small{display:block;font-size:.72rem;font-weight:700;letter-spacing:.14em;opacity:.75}
+.cta-btns a.line{background:#06c755;border-color:#06c755;color:#fff}
+.cta-btns a:focus-visible,.topnav a:focus-visible,.faq summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.find-shop{margin-top:26px;background:var(--paper2);border-radius:18px;padding:26px}
+.find-shop h3{margin:0 0 10px;font-size:1.2rem}
+.find-shop ul{margin:0;padding-left:1.3em;color:var(--sub);display:grid;gap:6px}
+.find-shop b{color:var(--ink)}
+.compare{display:grid;gap:16px;margin-top:26px}
+@media(min-width:720px){.compare{grid-template-columns:1fr 1fr}}
+.compare-card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:24px 26px}
+.compare-card.premium{border:2px solid var(--gold)}
+.compare-card .tag{display:inline-block;font-weight:900;font-size:.8rem;letter-spacing:.1em;padding:3px 12px;border-radius:999px;color:#fff;background:var(--igusa)}
+.compare-card.premium .tag{background:var(--gold);color:#2a2110}
+@media (prefers-color-scheme: dark){.compare-card .tag{color:#171b12}}
+.compare-card h3{margin:12px 0 6px;font-size:1.3rem}
+.compare-card p{margin:0;color:var(--sub)}
+.compare-card ul{list-style:none;margin:14px 0 0;padding:12px 0 0;border-top:1.5px dotted var(--line);display:grid;gap:6px;font-weight:700;font-size:.95rem}
+.compare-card ul li::before{content:"✓ ";color:var(--igusa);font-weight:900}
+.compare-note{color:var(--sub);margin:16px 0 0}
+.faq{display:grid;gap:12px;margin-top:8px}
+.faq details{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:0 22px}
+.faq summary{cursor:pointer;font-weight:900;padding:16px 28px 16px 0;position:relative;list-style:none;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q. ";color:var(--gold)}
+.faq summary::after{content:"+";position:absolute;right:2px;top:12px;font-size:1.4rem;color:var(--igusa)}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:0 0 18px;color:var(--sub)}
+.news{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:0}
+.news li{display:grid;gap:2px;padding:16px 4px;border-bottom:1.5px dotted var(--line)}
+@media(min-width:720px){.news li{grid-template-columns:130px 1fr;gap:20px}}
+.news time{font-weight:900;color:var(--gold);letter-spacing:.06em}
+.news p{margin:0}
+.mobile-cta{display:none}
+@media(max-width:819px){
+  body{padding-bottom:calc(72px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .mobile-cta{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--card);border-top:1.5px solid var(--line);padding:8px 10px;padding-bottom:calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .mobile-cta a{text-decoration:none;text-align:center;font-weight:900;font-size:.92rem;border-radius:12px;padding:10px 4px;min-height:48px;color:var(--igusa-d)}
+  .mobile-cta a.line{background:#06c755;color:#fff}
+  .mobile-cta a.tel{border:1.5px solid var(--igusa)}
+}
 </style>
 </head>
 <body>
@@ -285,6 +341,22 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
     <div class="marquee-group"><span>畳替えで、みんなを癒して笑顔に。</span><span class="dot">◆</span><span>聖和表 SHOWA TATAMI</span><span class="dot">◆</span><span>熊本県八代市のいぐさ</span><span class="dot">◆</span><span>作り手の顔が見える畳表</span><span class="dot">◆</span></div>
   </div>
 </div>
+
+
+<nav class="topnav" aria-label="ページ内のご案内">
+  <div class="topnav-in">
+    <a href="#okyakusama">一般の方へ</a>
+    <a href="#tatamiyasan">畳屋さんへ</a>
+    <a href="#tonyasan">問屋さんへ</a>
+    <a href="#nagare">畳替えの流れ</a>
+    <a href="#faq">よくある質問</a>
+    <a href="#news">お知らせ</a>
+    <span class="nav-cta">
+      <a href="tel:+819095775472">電話 090-9577-5472</a>
+      <a class="line" href="https://lin.ee/P2bObL2" target="_blank" rel="noopener">LINEで相談</a>
+    </span>
+  </div>
+</nav>
 
 <section>
   <div class="wrap">
@@ -364,6 +436,31 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
         </ul>
       </div>
     </div>
+
+    <h3 class="subhead" id="nagare">畳替えの流れ</h3>
+    <p class="sub-lead">聖和表で畳替えをするときの流れです。費用は畳の大きさ・枚数・工事の内容で変わりますので、見積もりのときに畳屋さんへご確認ください。かかる日数も、畳屋さんによって違います。</p>
+    <div class="steps">
+      <div class="step"><div class="n">一</div><h3>近くの畳屋さんを探す</h3><p>お住まいの地域の畳屋さんを探します。探し方は下にまとめました。</p></div>
+      <div class="step"><div class="n">二</div><h3>「聖和表で」と伝える</h3><p>「聖和表でお願いします」と声をかけてください。premium が気になる方も、そのときにご相談を。</p></div>
+      <div class="step"><div class="n">三</div><h3>採寸と見積もり</h3><p>畳の大きさや枚数、工事の内容で費用が決まります。分からないことは遠慮なく聞いてください。</p></div>
+      <div class="step"><div class="n">四</div><h3>施工と新しい香り</h3><p>表替えが終わったら、青々とした畳表といぐさの香りをお楽しみください。</p></div>
+    </div>
+    <div class="find-shop">
+      <h3>聖和表を扱う畳屋さんの探し方</h3>
+      <ul>
+        <li>インターネットで <b>「お住まいの市町村名＋畳店」</b> と検索すると、近くの畳屋さんが見つかります。</li>
+        <li>電話や店頭で <b>「熊本県八代市の聖和表で表替えをお願いできますか」</b> と聞いてみてください。</li>
+        <li>聖和表は <b>北は北海道から南は沖縄県まで</b>、全国の畳屋さんで販売していただいています。</li>
+        <li>近くの畳屋さんが見つからないときや、扱っているか分からないときは、下の電話・LINEから作り手へ直接お尋ねください。</li>
+      </ul>
+    </div>
+    <div class="cta-strip">
+      <p>畳替えのこと、聖和表のこと、気軽にご相談ください。</p>
+      <div class="cta-btns">
+        <a href="tel:+819095775472"><small>携帯（東家聖治）</small>090-9577-5472</a>
+        <a class="line" href="https://lin.ee/P2bObL2" target="_blank" rel="noopener"><small>LINE公式アカウント</small>友だち追加する</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -385,8 +482,27 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
       <div class="step"><div class="n">一</div><h3>顔が見える畳表</h3><p>「八代の東家さんが作った畳表です」と、お客さまに作り手を紹介できます。</p></div>
       <div class="step"><div class="n">二</div><h3>産地直送の品質</h3><p>いぐさ加工農家が育てて織るので、畳表の状態を自分の目で確かめてお届けします。</p></div>
       <div class="step"><div class="n">三</div><h3>聖和表 premium</h3><p>上質な一枚を求めるお客さま向けのグレードもご用意しています。</p></div>
-      <div class="step"><div class="n">四</div><h3>まずはご相談を</h3><p>取扱いのご相談は Instagram からお気軽にどうぞ。畳の話、大歓迎です。</p></div>
+      <div class="step"><div class="n">四</div><h3>まずはご相談を</h3><p>取扱いのご相談は、お電話・LINE・Instagram からお気軽にどうぞ。畳の話、大歓迎です。</p></div>
     </div>
+
+    <h3 class="subhead">聖和表と聖和表 premium の選び方</h3>
+    <p class="sub-lead">聖和表には、ふだんの畳替えにおすすめの聖和表と、上質な一枚を求める方向けの聖和表 premium があります。</p>
+    <div class="compare">
+      <div class="compare-card">
+        <span class="tag">おすすめ</span>
+        <h3>聖和表</h3>
+        <p>八代のいぐさで織る、聖和表の基本の一枚です。畳替えを考えている方に。</p>
+        <ul><li>作り手の顔が見える畳表</li><li>いぐさの香りと青々とした色</li></ul>
+      </div>
+      <div class="compare-card premium">
+        <span class="tag">上質な一枚</span>
+        <h3>聖和表 premium</h3>
+        <p>上質な一枚を求めるお客さま向けのグレードです。大切なお部屋の畳替えに。</p>
+        <ul><li>上質さを求める方向け</li><li>畳屋さんでご相談いただけます</li></ul>
+      </div>
+    </div>
+    <p class="compare-note">どちらが合うか迷ったら、畳屋さんにお部屋の使い方を伝えてご相談ください。詳しい違いは、作り手へのお電話・LINEでもお答えします。一般の方には価格を公開していませんので、お値段は畳屋さんでご確認ください。</p>
+
   </div>
 </section>
 
@@ -475,7 +591,11 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
       <p class="route"><span>北は北海道</span><i aria-hidden="true"></i><span>南は沖縄県</span></p>
       <h2>全国の畳屋さんで、<br>聖和表を販売していただいています</h2>
       <p>ありがたいことに、聖和表は北は北海道から南は沖縄県まで、全国の畳屋さんで販売していただいています。八代で育ったいぐさが、遠く離れたお部屋でも香っていると思うと、とてもうれしくなります。</p>
-      <p class="ask">畳替えのときは、お近くの畳屋さんで「聖和表でお願いします」と、気軽に声をかけてみてくださいね。</p>
+      <p class="ask">畳替えのときは、お近くの畳屋さんで「聖和表でお願いします」と、気軽に声をかけてみてくださいね。近くの畳屋さんが分からないときは、作り手へ直接お尋ねください。</p>
+      <div class="cta-btns" style="justify-content:center;margin-top:20px">
+        <a href="tel:+819095775472"><small>携帯（東家聖治）</small>090-9577-5472</a>
+        <a class="line" href="https://lin.ee/P2bObL2" target="_blank" rel="noopener"><small>LINE公式アカウント</small>友だち追加する</a>
+      </div>
     </div>
   </div>
 </section>
@@ -586,6 +706,7 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
           <h4>注文の連絡先</h4>
           <div class="member-contact">
             <a href="tel:+819095775472"><small>携帯（東家聖治）</small>090-9577-5472</a>
+            <a href="https://lin.ee/P2bObL2" target="_blank" rel="noopener"><small>LINE公式アカウント</small>友だち追加する</a>
             <a href="https://m.me/touya.seizi" target="_blank" rel="noopener"><small>Facebook メッセンジャー</small>メッセージを送る</a>
             <span><small>Instagram</small>@seiji_touya</span>
           </div>
@@ -601,6 +722,66 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
   </div>
 </section>
 
+
+<section id="news">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">お知らせ</span><h2>お知らせ</h2></div>
+    <ul class="news">
+      <li><time datetime="2027-01-01">2027.01.01</time><p>ホームページに「畳替えの流れ」「聖和表を扱う畳屋さんの探し方」「よくある質問」を追加しました。</p></li>
+      <li><time datetime="2027-01-01">2027.01.01</time><p>聖和表のホームページを公開しました。一般の方へ、畳屋さんへ、問屋さんへの入口をご用意しています。</p></li>
+      <li><time>随時更新</time><p>いぐさ田の様子や畳のお手入れのコツは、Instagram（@seiji_touya）と YouTube でお届けしています。入荷のお知らせは LINE でもご案内します。</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">質問</span><h2>よくある質問</h2></div>
+    <p class="lead">畳替えや聖和表について、よく聞かれることをまとめました。ここにないことは、お電話・LINEで気軽にお尋ねください。</p>
+    <div class="faq">
+      <details>
+        <summary>畳替えの替えどきはいつですか</summary>
+        <p>畳表の色があせてきたり、ささくれが気になったりしたら替えどきです。数年に一度の表替えで、畳は長持ちします。</p>
+      </details>
+      <details>
+        <summary>費用はいくらくらいかかりますか</summary>
+        <p>費用は畳の大きさ・枚数・工事の内容で変わります。このページでは一般の方に価格を公開していませんので、お近くの畳屋さんで見積もりをご相談ください。</p>
+      </details>
+      <details>
+        <summary>聖和表はどこで頼めますか</summary>
+        <p>お近くの畳屋さんに「聖和表でお願いします」と声をかけてください。聖和表は北は北海道から南は沖縄県まで、全国の畳屋さんで販売していただいています。近くの畳屋さんが見つからないときは、作り手へお電話・LINEでお尋ねください。</p>
+      </details>
+      <details>
+        <summary>聖和表と聖和表 premium はどう違いますか</summary>
+        <p>聖和表 premium は、上質な一枚を求めるお客さま向けのグレードです。どちらが合うか迷ったら、畳屋さんにお部屋の使い方を伝えてご相談ください。詳しい違いは作り手でもお答えします。</p>
+      </details>
+      <details>
+        <summary>畳表の色は変わりますか</summary>
+        <p>新しい畳表は青々とした色をしていますが、いぐさは年月とともに落ち着いた色合いに変わっていきます。それも天然のいぐさならではの楽しみです。</p>
+      </details>
+      <details>
+        <summary>畳のお手入れはどうすればいいですか</summary>
+        <p>掃除機は畳の目に沿ってかけ、水拭きをするときは固く絞った布で軽く拭いてください。換気をして湿気をためないことも大切です。お手入れのコツは Instagram でもお届けしています。</p>
+      </details>
+      <details>
+        <summary>注文してから施工まで何日かかりますか</summary>
+        <p>かかる日数は畳屋さんや工事の内容によって違います。見積もりのときに、畳屋さんへご確認ください。</p>
+      </details>
+      <details>
+        <summary>畳屋さん・問屋さんが取り扱うにはどうすればいいですか</summary>
+        <p>お電話・LINE・メッセンジャーで「取扱いについて」とお声がけください。畳屋さんと問屋さんでは販売価格が違うため、合言葉も価格表も分けています。合言葉は、お取り扱いいただく方へ直接お伝えします。</p>
+      </details>
+    </div>
+    <div class="cta-strip">
+      <p>ほかに聞きたいことがあれば、気軽にどうぞ。</p>
+      <div class="cta-btns">
+        <a href="tel:+819095775472"><small>携帯（東家聖治）</small>090-9577-5472</a>
+        <a class="line" href="https://lin.ee/P2bObL2" target="_blank" rel="noopener"><small>LINE公式アカウント</small>友だち追加する</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="contact">
   <div class="wrap">
     <div class="contact">
@@ -611,9 +792,10 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
           <p class="contact-lead">お気軽にお問い合わせください。</p>
         </div>
       </div>
-      <p>畳替えのご相談も、聖和表の取扱いのご相談も、問屋さんのお取り扱いのご相談も、お電話・Instagram・Facebook のメッセンジャーで受け付けています。YouTube でも動画を公開しています。一般の方も、畳屋さんも、問屋さんも、みなさん歓迎です。</p>
+      <p>畳替えのご相談も、聖和表の取扱いのご相談も、問屋さんのお取り扱いのご相談も、お電話・LINE・Instagram・Facebook のメッセンジャーで受け付けています。YouTube でも動画を公開しています。一般の方も、畳屋さんも、問屋さんも、みなさん歓迎です。</p>
       <div class="contact-actions">
         <a class="handle phone" href="tel:+819095775472"><small>携帯（東家聖治）</small>090-9577-5472</a>
+        <a class="handle" href="https://lin.ee/P2bObL2" target="_blank" rel="noopener"><small>LINE公式アカウント</small>友だち追加する</a>
         <a class="handle" href="https://m.me/touya.seizi" target="_blank" rel="noopener"><small>Facebook メッセンジャー</small>メッセージを送る</a>
         <span class="handle"><small>Instagram</small>@seiji_touya</span>
         <a class="handle" href="https://www.youtube.com/@user-sr3rx5pi9g" target="_blank" rel="noopener"><small>YouTube</small>動画を見る</a>
@@ -628,11 +810,17 @@ footer .brand{font-family:"Shippori Mincho B1",serif;font-size:1.25rem;font-weig
   <p>熊本県八代市 ・ 東家聖治<br>畳替えで、みんなを癒して笑顔に。</p>
 </footer>
 
+<div class="mobile-cta" aria-label="お問い合わせ">
+  <a class="tel" href="tel:+819095775472">電話する</a>
+  <a class="line" href="https://lin.ee/P2bObL2" target="_blank" rel="noopener">LINEで相談</a>
+  <a href="#faq">よくある質問</a>
+</div>
+
 <script>
 (function(){
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce || !('IntersectionObserver' in window)) return;
-  var els = document.querySelectorAll('.sec-head,.lead,.row figure,.points li,.photo-strip figure,.pair figure,.step,.nationwide,.maker figure,.maker > div,.member-card,.wholesale-card');
+  var els = document.querySelectorAll('.sec-head,.lead,.row figure,.points li,.photo-strip figure,.pair figure,.step,.nationwide,.maker figure,.maker > div,.member-card,.wholesale-card,.compare-card,.faq details,.news li,.find-shop,.cta-strip');
   var counts = new Map();
   els.forEach(function(el){
     el.setAttribute('data-reveal','');
